@@ -1,0 +1,14 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #100c0a;
+  overflow: hidden;
+}
+
+#board {
+  display: block;
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: auto;
+  margin: 0 auto;
+  background: #100c0a;
+}
